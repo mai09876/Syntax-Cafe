@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Syntax Cafe | Aesthetic Digital Dining</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="nav-logo">THE SYNTAX CAFE</div>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#game">Interactive Art</a>
+        </div>
+    </nav>
+
+    <header id="about" class="hero">
+        <h1>Logic in Every Drop</h1>
+        <p>
+            What makes us stand out from the rest? We treat every recipe like a critical algorithm. 
+            Founded by developers who realized that great code starts with great caffeine, 
+            The Syntax Cafe is the ultimate environment for deep work and high-performance snacking.
+        </p>
+        <p><strong>Our History:</strong> Started in a small campus computer lab, we've evolved into the city's premier hub for tech-driven flavor.</p>
+    </header>
+
+    <section id="menu" class="menu-section">
+        <h2 class="menu-title">The Daily Log (Available Menu)</h2>
+        <div class="menu-grid">
+            <div class="menu-item">
+                <div class="image-placeholder">
+                    <img src="images/screenshot 2026-05-16 114108.png" alt="Boolean Brew" onerror="this.style.display='none';">
+                    <span class="placeholder-label">Insert Boolean Brew Image</span>
+                </div>
+                <h3>1. Boolean Brew</h3>
+                <p>A stark, powerful black coffee—either exactly what you need or nothing at all</p>
+            </div>
+
+            <div class="menu-item">
+                <div class="image-placeholder">
+                    <img src="images/Screenshot 2026-05-16 114612.png" alt="Array Croissant" onerror="this.style.display='none';">
+                    <span class="placeholder-label">Insert Array Croissant Image</span>
+                </div>
+                <h3>2. The Array Croissant</h3>
+                <p>Flaky, multi-layered pastry served in an ordered sequence of butter and flour.</p>
+            </div>
+
+            <div class="menu-item">
+                <div class="image-placeholder">
+                    <img src="images/Screenshot 2026-05-16 114726.png" alt="Recursive Roast" onerror="this.style.display='none';">
+                    <span class="placeholder-label">Insert Recursive Roast Image</span>
+                </div>
+                <h3>3. Recursive Roast</h3>
+                <p>A pour-over coffee with deep, repeating notes of chocolate and hazelnut.</p>
+            </div>
+
+            <div class="menu-item">
+                <div class="image-placeholder">
+                    <img src="images/Screenshot 2026-05-16 114839.png" alt="Floating Point Latte" onerror="this.style.display='none';">
+                    <span class="placeholder-label">Insert Latte Image</span>
+                </div>
+                <h3>4. Floating Point Latte</h3>
+                <p>A creamy latte topped with light, airy foam that feels like it’s drifting.</p>
+            </div>
+
+            <div class="menu-item">
+                <div class="image-placeholder">
+                    <img src="images/Screenshot 2026-05-16 115012.png" alt="Vanilla Variable" onerror="this.style.display='none';">
+                    <span class="placeholder-label">Insert Muffin Image</span>
+                </div>
+                <h3>5. Vanilla Variable</h3>
+                <p>A sweet, adaptable vanilla bean muffin that pairs perfectly with any drink.</p>
+            </div>
+
+            <div class="menu-item">
+                <div class="image-placeholder">
+                    <img src="images/Screenshot 2026-05-16 115128.png" alt="Root Access Bagel" onerror="this.style.display='none';">
+                    <span class="placeholder-label">Insert Bagel Image</span>
+                </div>
+                <h3>6. Root Access Bagel</h3>
+                <p>A hearty, everything bagel that gives you the administrative permissions to tackle the day.</p>
+            </div>
+
+            <div class="menu-item">
+                <div class="image-placeholder">
+                    <img src="images/Screenshot 2026-05-16 115233.png" alt="Async Avocado Toast" onerror="this.style.display='none';">
+                    <span class="placeholder-label">Insert Toast Image</span>
+                </div>
+                <h3>7. Async Avocado Toast</h3>
+                <p>A healthy meal that arrives exactly when you need it, ensuring your workflow is never blocked.</p>
+            </div>
+
+            <div class="menu-item">
+                <div class="image-placeholder">
+                    <img src="images/Screenshot 2026-05-16 115337.png" alt="Kernel Cake" onerror="this.style.display='none';">
+                    <span class="placeholder-label">Insert Cake Image</span>
+                </div>
+                <h3>8. Kernel Cake</h3>
+                <p>A dense, rich chocolate lava cake that serves as the core of our dessert menu.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="game" class="game-area">
+        <h2 class="menu-title" style="color: white;">Latte Art Hero </h2>
+        <p style="margin-bottom: 2rem; color: #d9c5b2;">
+            Be creative! Click and drag inside the cup to pour your milk and create unique 2D art.
+        </p>
+        
+        <canvas id="latteCanvas" width="400" height="400"></canvas>
+        
+        <div style="margin-top: 20px;">
+            <button onclick="resetCup()" class="btn-action">Clean the Cup (Reset)</button>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 The Syntax Cafe | Multimedia Development Activity | NO TEMPLATE </p>
+    </footer>
+
+    <script src="game.js"></script>
+</body>
+</html>
